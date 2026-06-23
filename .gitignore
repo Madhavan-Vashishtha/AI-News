@@ -25,7 +25,3 @@ dist-ssr
 
 
 /.env
-
-backend/venv/.env
-backend/venv/firebase-admin-key.json
-!backend/venv/main.py
